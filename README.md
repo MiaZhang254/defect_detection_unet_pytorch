@@ -1,0 +1,2 @@
+# defect_detection_unet_pytorch
+使用pytorch搭建unet网络进行气泡、毛刺缺陷的识别
