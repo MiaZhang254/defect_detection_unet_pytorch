@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(find \"e:/University/graduate/defect_detection/recurrence/5_unet\" -type d -name \"dataset\" 2>/dev/null; find \"e:/University/graduate/defect_detection/recurrence\" -maxdepth 3 -type d -name \"images\" 2>/dev/null | head -20)",
+      "Read(//e/University/graduate/defect_detection/recurrence/**)"
+    ]
+  }
+}
